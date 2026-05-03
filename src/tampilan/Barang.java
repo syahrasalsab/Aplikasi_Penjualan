@@ -11,7 +11,7 @@ import java.awt.event.KeyEvent;
 import koneksi.koneksi;
 /**
  *
- * @author raisa
+ * @author syahra
  */
 public class Barang extends javax.swing.JFrame {
     private Connection conn = new koneksi().connect();
